@@ -372,5 +372,9 @@
   "etat": "ignore",
   "date": "2026-11-30",
   "raison": "Seul la modif de bagarre est prise en compte"
+ },
+ "c3379d4f3a6b47572149ad15": {
+  "etat": "fait",
+  "date": "2026-11-30"
  }
 }
