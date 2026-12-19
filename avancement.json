@@ -481,6 +481,7 @@
  },
  "3a6f651a36e44ada923bd261": {
   "etat": "ignore",
-  "date": "2026-12-19"
+  "date": "2026-12-19",
+  "raison": "Corps fantome est un pouvoir de vénérable, donc hors scope FCF"
  }
 }
