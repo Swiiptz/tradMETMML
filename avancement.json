@@ -826,5 +826,9 @@
   "etat": "ignore",
   "date": "2026-12-27",
   "raison": "Statut VO pas dans les regles FCF"
+ },
+ "17dfdb4a5f3c11e32d379648": {
+  "etat": "ignore",
+  "date": "2026-12-27"
  }
 }
